@@ -1,0 +1,23 @@
+[package]
+name = "lexparse"
+version = "0.1.0"
+edition = "2024"
+authors = ["Antonin Brauer"]
+description = "A simple Lexer/Parser lib"
+license = "MIT"
+repository = "https://github.com/Taraxtix/lexparse"
+keywords = ["parser", "lexer", "simple"]
+categories = ["parser", "lexer"]
+readme = "README.md"
+
+[dependencies]
+
+[lints.clippy]
+correctness = "warn"
+suspicious = "warn"
+complexity = "warn"
+perf = "warn"
+style = "warn"
+pedantic = "warn"
+cargo = "warn"
+nursery = "warn"
